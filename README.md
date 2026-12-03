@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Linux System Administration & Automation Toolkit
 
 ## Project Overview
@@ -86,3 +87,6 @@ chmod +x *.sh
 
 ## Conclusion
 This project demonstrates the practical use of Bash scripting for Linux system administration and automation. It combines multiple administrative operations into a single menu-driven toolkit and generates reports to support system monitoring and maintenance.
+=======
+# Linux_Admin_Toolkit
+>>>>>>> 96d7429022d331b7f60af402610623aca3ad4bbe
