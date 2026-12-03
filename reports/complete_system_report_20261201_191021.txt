@@ -1,0 +1,60 @@
+==========================================
+       COMPLETE SYSTEM REPORT
+==========================================
+Generated on: Tue Dec  1 19:10:21 UTC 2026
+Hostname: MONDAY-LAPTOP
+
+---------- SYSTEM INFORMATION ----------
+Linux MONDAY-LAPTOP 6.18.58.1-microsoft-standard-WSL2 #1 SMP PREEMPT_DYNAMIC Tue Oct 27 00:24:11 UTC 2026 x86_64 GNU/Linux
+
+---------- UPTIME ----------
+ 19:10:21 up  3:05,  1 user,  load average: 0.02, 0.02, 0.00
+
+---------- MEMORY USAGE ----------
+               total        used        free      shared  buff/cache   available
+Mem:           7.4Gi       574Mi       6.8Gi       4.2Mi       205Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+---------- DISK USAGE ----------
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         150G  128G   23G  86% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.6G  955G   1% /
+none            3.8G   44K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  540K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  104K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  104K  3.8G   1% /mnt/wslg/doc
+C:\             150G  128G   23G  86% /mnt/c
+D:\             150G   16G  134G  11% /mnt/d
+E:\             150G   21G  129G  14% /mnt/e
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           760M   12K  760M   1% /run/user/1000
+
+---------- TOP 10 PROCESSES ----------
+    PID USER     COMMAND         %CPU %MEM
+      9 root     init             0.0  0.0
+     88 root     systemd-udevd    0.0  0.1
+   2573 polkitd  polkitd          0.0  0.1
+      1 root     systemd          0.0  0.1
+    338 root     Relay(339)       0.0  0.0
+    339 Monday   bash             0.0  0.0
+     49 root     systemd-journal  0.0  0.2
+    163 root     networkd-dispat  0.0  0.3
+    235 _chrony  chronyd          0.0  0.1
+    171 root     systemd-logind   0.0  0.1
+
+---------- PROJECT LOG FILES ----------
+backup_restore.log
+
+==========================================
+          END OF REPORT
+==========================================

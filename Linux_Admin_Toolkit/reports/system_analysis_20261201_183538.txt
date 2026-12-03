@@ -1,0 +1,40 @@
+LINUX ADMINISTRATION TOOLKIT
+SYSTEM ANALYSIS REPORT
+Date: Tue Dec  1 18:38:35 UTC 2026
+========================================
+
+RUNNING PROCESSES
+    PID USER     COMMAND         %CPU %MEM
+      9 root     init             0.0  0.0
+     88 root     systemd-udevd    0.0  0.1
+      1 root     systemd          0.0  0.1
+    338 root     Relay(339)       0.0  0.0
+   2007 Monday   process_monitor  0.0  0.0
+    339 Monday   bash             0.0  0.0
+     49 root     systemd-journal  0.0  0.2
+    163 root     networkd-dispat  0.0  0.3
+    235 _chrony  chronyd          0.0  0.1
+    171 root     systemd-logind   0.0  0.1
+    383 Monday   systemd          0.0  0.1
+    284 root     unattended-upgr  0.0  0.4
+     66 systemd+ systemd-resolve  0.0  0.1
+    189 syslog   rsyslogd         0.0  0.0
+    156 message+ dbus-daemon      0.0  0.0
+
+DISK UTILIZATION
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.6G  955G   1% /
+
+LARGEST PROJECT FILES AND DIRECTORIES
+128K	/home/Monday/Linux_Admin_Toolkit
+32K	/home/Monday/Linux_Admin_Toolkit/sample_Data
+32K	/home/Monday/Linux_Admin_Toolkit/restored
+28K	/home/Monday/Linux_Admin_Toolkit/restored/restore_20261201_180537
+24K	/home/Monday/Linux_Admin_Toolkit/sample_Data/StudentFiles
+24K	/home/Monday/Linux_Admin_Toolkit/restored/restore_20261201_180537/StudentFiles
+16K	/home/Monday/Linux_Admin_Toolkit/reports
+12K	/home/Monday/Linux_Admin_Toolkit/backups
+8.0K	/home/Monday/Linux_Admin_Toolkit/process_monitor.sh
+8.0K	/home/Monday/Linux_Admin_Toolkit/logs
+
+Report generated successfully.

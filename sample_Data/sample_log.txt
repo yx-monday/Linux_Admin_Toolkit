@@ -1,0 +1,9 @@
+[INFO] System started successfully.
+[ERROR] Failed to connect to database.
+[WARNING] Disk space is getting low.
+[INFO] User login successful.
+[ERROR] Backup operation failed.
+[WARNING] Memory usage is above normal.
+[INFO] Service restarted successfully.
+[ERROR] Configuration file missing.
+[WARNING] Network connection is unstable.

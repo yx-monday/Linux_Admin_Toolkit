@@ -1,0 +1,20 @@
+LINUX ADMINISTRATION TOOLKIT
+LOG FILE ANALYSIS REPORT
+========================================
+Date: Tue Dec  1 18:21:47 UTC 2026
+File: /home/Monday/Linux_Admin_Toolkit/sample_Data/sample_log.txt
+Total Lines: 9
+Error Count: 3
+Warning Count: 3
+Total Matches: 6
+
+RECENT MATCHING ENTRIES
+----------------------------------------
+[ERROR] Failed to connect to database.
+[WARNING] Disk space is getting low.
+[ERROR] Backup operation failed.
+[WARNING] Memory usage is above normal.
+[ERROR] Configuration file missing.
+[WARNING] Network connection is unstable.
+
+Analysis completed successfully.
